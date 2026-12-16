@@ -25,10 +25,9 @@ Quero continuar evoluindo na área de tecnologia, explorar o desenvolvimento **F
 ## Formação e próximos estudos
 
 - **Técnico em Desenvolvimento de Sistemas — SENAI:** em andamento.
-- **Ciência da Computação — Faculdade Pitágoras:** início previsto para breve.
+- **Ciência da Computação — Faculdade Pitágoras:** Em andamento.
 - **1º semestre:** Lógica e Matemática Computacional, Matemática Discreta, Física Geral, Sistemas Operacionais e Educação Projeto de Vida.
-- **2º semestre:** Algoritmos e Técnicas de Programação.
-
+- **2º semestre:** A iniciar.
 ## Tecnologias e ferramentas
 
 **Em prática nos projetos:**

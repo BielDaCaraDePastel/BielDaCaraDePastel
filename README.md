@@ -52,7 +52,6 @@ Quero continuar evoluindo na área de tecnologia, explorar o desenvolvimento **F
   <img height="165" src="profile/top-langs.svg" alt="Linguagens detectadas nos repositórios públicos">
 </div>
 
-<p align="center"><sub>Cartões atualizados automaticamente pelo GitHub Actions. As linguagens detectadas não representam, por si só, nível de domínio.</sub></p>
 
 ## Projetos
 

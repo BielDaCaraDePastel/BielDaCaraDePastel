@@ -75,4 +75,3 @@ Estou construindo meu histórico por aqui — novos estudos e projetos virão co
 ---
 
 <p align="center">Obrigado pela visita e não se esqueça: <strong>“Let it rip.”</strong></p>
-<p align="center"><sub>Banner: GIF escolhido pelo Gabriel, via <a href="https://giphy.com/gifs/RawFury-JYgAEOxUmt7BRzSWIh">GIPHY</a>.</sub></p>

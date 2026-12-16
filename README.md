@@ -2,7 +2,7 @@
   <img src="assets/banner.gif" alt="Banner animado em estética futurista" width="100%">
 </div>
 
-<h1 align="center">Olá, eu sou Gabriel 👋</h1>
+<h1 align="center">Olá, eu meu nome e Gabriel!</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F23838&center=true&vCenter=true&width=700&lines=Desenvolvedor+em+forma%C3%A7%C3%A3o;Learning+by+building;Explorando+o+Full+Stack;Curious+about+technology" alt="Frases animadas: desenvolvedor em formação, learning by building, explorando o Full Stack e curious about technology">
